@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Melat Kebede | Data Scientist</title>
+    <style>
+        /* ---------- RESET & BASE ---------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f9fafb;
+            color: #1e293b;
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 2.5rem 2rem;
+            border-radius: 1rem;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+        }
+
+        /* ---------- TYPOGRAPHY ---------- */
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-bottom: 0.25rem;
+        }
+        .subhead {
+            font-size: 1.1rem;
+            color: #475569;
+            margin-bottom: 1.5rem;
+            border-left: 4px solid #3b82f6;
+            padding-left: 1rem;
+        }
+        h2 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-top: 2rem;
+            margin-bottom: 0.75rem;
+            border-bottom: 2px solid #eef2f6;
+            padding-bottom: 0.3rem;
+        }
+        a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* ---------- CONTACT ---------- */
+        .contact {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem 1.5rem;
+            margin: 1rem 0 1.5rem 0;
+            padding: 0.75rem 0;
+            border-top: 1px solid #eef2f6;
+            border-bottom: 1px solid #eef2f6;
+        }
+        .contact a {
+            font-size: 0.95rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
+        }
+
+        /* ---------- LISTS ---------- */
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        ul li {
+            margin-bottom: 0.6rem;
+            padding-left: 1.2rem;
+            position: relative;
+        }
+        ul li::before {
+            content: "▹";
+            position: absolute;
+            left: 0;
+            color: #3b82f6;
+            font-weight: 600;
+        }
+
+        /* ---------- PROJECT / EXPERIENCE CARDS ---------- */
+        .card {
+            margin: 1.2rem 0;
+            padding: 1rem 1.2rem;
+            background: #f8fafc;
+            border-radius: 0.5rem;
+            border-left: 4px solid #3b82f6;
+        }
+        .card h3 {
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-bottom: 0.2rem;
+        }
+        .card .meta {
+            font-size: 0.85rem;
+            color: #64748b;
+            margin-bottom: 0.4rem;
+        }
+
+        /* ---------- SKILLS ---------- */
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 0.5rem;
+        }
+        .skill-tag {
+            background: #eef2f6;
+            color: #1e293b;
+            padding: 0.2rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        /* ---------- FOOTER ---------- */
+        .footer {
+            margin-top: 2.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #eef2f6;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #94a3b8;
+        }
+
+        /* ---------- RESPONSIVE ---------- */
+        @media (max-width: 600px) {
+            .container { padding: 1.5rem 1rem; }
+            h1 { font-size: 1.8rem; }
+            .contact { flex-direction: column; gap: 0.3rem; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <!-- ===== HEADER ===== -->
+    <h1>Melat Kebede</h1>
+    <div class="subhead">Data Scientist · AI Researcher · Machine Learning</div>
+
+    <!-- ===== CONTACT ===== -->
+    <div class="contact">
+        <a href="mailto:melatkebedeabraham@gmail.com">📧 Email</a>
+        <a href="https://github.com/MelatKebedeAbraham" target="_blank">🐙 GitHub</a>
+        <a href="https://www.linkedin.com/in/MelatKebede" target="_blank">🔗 LinkedIn</a>
+        <a href="#" target="_blank">📄 CV</a>
+        <span>📍 Addis Ababa, Ethiopia</span>
+    </div>
+
+    <!-- ===== ABOUT ===== -->
+    <h2>About Me</h2>
+    <p>
+        I am a Data Scientist with an MSc in Computer Engineering and a passion for building reliable, interpretable machine learning systems.
+        My research focuses on <strong>anomaly detection, model compression, and probabilistic modelling</strong> — with applications in fraud detection, predictive maintenance, and resource‑constrained environments.
+        I am currently applying for doctoral positions in Europe, aiming to contribute to cutting‑edge research in AI and its real‑world impact.
+    </p>
+
+    <!-- ===== RESEARCH ===== -->
+    <h2>Research</h2>
+
+    <div class="card">
+        <h3>Adaptive Fraud Detection in Mobile Money</h3>
+        <div class="meta">MSc Thesis · Addis Ababa University · 2024</div>
+        <p>Developed a hybrid autoencoder‑MLP model that improved detection of unseen fraud patterns by <strong>6%</strong> using feature augmentation and clustering.</p>
+    </div>
+
+    <div class="card">
+        <h3>Model Compression for CubeSat</h3>
+        <div class="meta">Collaborative Research · Submitted 2025</div>
+        <p>Applied compression techniques (pruning, quantisation) to a CNN for star classification under extreme memory and compute constraints — maintaining accuracy while reducing model size.</p>
+    </div>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <h2>Experience</h2>
+
+    <div class="card">
+        <h3>Data Scientist</h3>
+        <div class="meta">Holland Dairy PLC · Dec 2023 – Present</div>
+        <ul>
+            <li>Built Python pipelines on Microsoft OneLake, cutting processing time by <strong>50%</strong>.</li>
+            <li>Developed geospatial optimisation models for delivery route planning.</li>
+            <li>Automated end‑to‑end workflows, reducing report generation time by <strong>40%</strong>.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Data Analyst (Part‑Time, Remote)</h3>
+        <div class="meta">Hathorn Advisory · Feb 2026 – Present</div>
+        <ul>
+            <li>Built client‑facing dashboards for lead generation and financial reporting.</li>
+            <li>Automated reconciliation of internal records against bank cash flow data.</li>
+        </ul>
+    </div>
+
+    <!-- ===== SKILLS ===== -->
+    <h2>Skills</h2>
+    <div class="skills">
+        <span class="skill-tag">Python</span>
+        <span class="skill-tag">PyTorch</span>
+        <span class="skill-tag">TensorFlow</span>
+        <span class="skill-tag">SQL</span>
+        <span class="skill-tag">Power BI</span>
+        <span class="skill-tag">Tableau</span>
+        <span class="skill-tag">Azure</span>
+        <span class="skill-tag">AWS</span>
+        <span class="skill-tag">Anomaly Detection</span>
+        <span class="skill-tag">Model Compression</span>
+        <span class="skill-tag">Optimisation</span>
+        <span class="skill-tag">Time‑Series Analysis</span>
+    </div>
+
+    <!-- ===== PUBLICATIONS ===== -->
+    <h2>Publications</h2>
+    <ul>
+        <li><strong>Kebede, M.</strong> et al. "Hackathons: From Novel Ideas to Novel Deployable Solutions." <em>Submitted for review</em>, 2025.</li>
+    </ul>
+
+    <!-- ===== FOOTER ===== -->
+    <div class="footer">
+        © 2026 Melat Kebede · Built with GitHub Pages
+    </div>
+
+</div>
+</body>
+</html>
